@@ -1,0 +1,36 @@
+# Dependencies
+/node_modules
+/dist
+/npm-debug.log*
+/yarn-error.log*
+/pnpm-debug.log*
+
+# Environment Variables
+.env
+.env.development
+.env.production
+
+# Build artifacts
+/build
+/out
+
+# Runtime data
+*.log
+*.pid
+*.seed
+/coverage
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# VS Code/IDE related files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+.project
+.classpath
+.settings
